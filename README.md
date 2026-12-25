@@ -136,6 +136,19 @@ There's an octopus, a creature with three hearts, two of them just for the gills
 This one needs a program that can run commands on the machine where the file is, such as Claude Code or Codex: it converts
 the file with `ffmpeg` and sends it. The recording is deleted once the clip is made, a day later at most.
 
+### A video of yourself
+
+3 to 60 seconds of you talking to a camera. The host takes your place: your face, your looks, your timing. Pauses, "um",
+repeated words and slow stretches are taken out, unless you ask to leave them.
+
+> Make a GhostCast clip from ~/Desktop/take.mp4, let Dean take my place.
+
+> Same video, one shot, no titles, and keep my own voice.
+
+The video stays on your machine. A small program, [track.py](https://ghostcast.live/track.py), reads it there, and only
+your voice and 58 numbers about your face, 30 times a second, are sent. It needs `uv` and `ffmpeg`, and downloads Google's
+face models (10 MB) the first time. Like a recording, it takes a program that can run commands on that machine.
+
 ### More to try
 
 > Turn today's three biggest AI stories into three clips.
@@ -157,8 +170,8 @@ Change the voice, the style, how much sarcasm, how fast they talk and how much t
 
 | Tool | What it does |
 |---|---|
-| `make_clip` | Starts a clip from a link, a prompt or a recording, in English or Russian |
-| `start_upload` | Gives a one-time address for a recording, and the commands that send it |
+| `make_clip` | Starts a clip from a link, a prompt, a recording or a video of yourself, in English or Russian |
+| `start_upload` | Gives a one-time address for a recording or a video's voice and face, and the commands that send it |
 | `get_clip` | Waits for it: its page, the mp4 and every word the host said |
 | `list_clips` | Your last 100 clips |
 | `get_options` | Characters, voices, styles, and how many clips you have left |
@@ -172,7 +185,8 @@ The server also hands out a skill, `make-clip`: how to get a good clip out of th
 - Anybody with a clip's link can open it. It is kept for 30 days, so download the ones you like.
 - The host won't tell stories about deaths, illness, war or crime with victims, and gives no medical, legal or financial advice.
 - The host tells it in their own words and can get something wrong. Read `said` before you post it.
-- A recording is performed as it is: pauses, "um" and all. Send only your own voice, or one you may use.
+- A recording is performed as it is: pauses, "um" and all. A video is cleaned first.
+- Send only your own voice and face, or ones you may use.
 
 Something is broken, or you made something great? [Open an issue](../../issues).
 
