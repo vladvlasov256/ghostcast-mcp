@@ -3,12 +3,12 @@
 <p align="center"><b>Give Claude a link or an idea. Get a 30-second video with a host who has opinions.</b></p>
 
 <table align="center"><tr>
-<td align="center"><a href="https://github.com/user-attachments/assets/42fa4add-66a8-4827-be53-9729bb5ce904"><img src="examples/link.webp" width="260" alt="Riya, a 3D host in a night-time studio, tells how the internet named a ship"></a><br><b>From a link</b></td>
-<td align="center"><a href="https://github.com/user-attachments/assets/0e22b0e2-7d64-499c-8631-f9cc5eff0b79"><img src="examples/notes.webp" width="260" alt="Dean, a 3D host, tells how a smart lock locked him out"></a><br><b>From your own story</b></td>
-<td align="center"><a href="https://github.com/user-attachments/assets/dfe7efc8-2964-441c-8cdc-642ca89da171"><img src="examples/idea.webp" width="260" alt="Riya tells about an octopus with three hearts"></a><br><b>From just an idea</b></td>
+<td align="center"><a href="#a-link"><img src="examples/link.webp" width="260" alt="Riya, a 3D host in a night-time studio, tells how the internet named a ship"></a><br><b>From a link</b></td>
+<td align="center"><a href="#your-own-story"><img src="examples/notes.webp" width="260" alt="Dean, a 3D host, tells how a smart lock locked him out"></a><br><b>From your own story</b></td>
+<td align="center"><a href="#just-an-idea"><img src="examples/idea.webp" width="260" alt="Riya tells about an octopus with three hearts"></a><br><b>From just an idea</b></td>
 </tr></table>
 
-<p align="center"><sub>Click a clip to watch it with sound. How each one was made is <a href="#what-to-ask-for">below</a>.</sub></p>
+<p align="center"><sub>Click a clip to watch it with sound and see what was asked for.</sub></p>
 
 GhostCast is an MCP server that films short vertical videos. A 3D host reads your article, or takes your facts, and tells
 the story in their own words: voice, camera, captions and full-screen cards included. It takes about two minutes.
