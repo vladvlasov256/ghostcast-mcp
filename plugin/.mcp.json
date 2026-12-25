@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "ghostcast": { "type": "http", "url": "https://ghostcast.live/mcp" }
+  }
+}

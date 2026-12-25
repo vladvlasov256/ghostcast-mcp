@@ -1,0 +1,152 @@
+<h1 align="center">GhostCast</h1>
+
+<p align="center"><b>Give Claude a link or an idea. Get a 30-second video with a host who has opinions.</b></p>
+
+<table align="center"><tr>
+<td align="center"><a href="VIDEO_LINK"><img src="examples/link.webp" width="260" alt="Riya, a 3D host in a night-time studio, tells how the internet named a ship"></a><br><b>From a link</b></td>
+<td align="center"><a href="VIDEO_NOTES"><img src="examples/notes.webp" width="260" alt="Dean, a 3D host, tells how a smart lock locked him out"></a><br><b>From your own story</b></td>
+<td align="center"><a href="VIDEO_IDEA"><img src="examples/idea.webp" width="260" alt="Riya tells about an octopus with three hearts"></a><br><b>From just an idea</b></td>
+</tr></table>
+
+<p align="center"><sub>Click a clip to watch it with sound. What was asked for each one is <a href="#what-to-ask-for">below</a>.</sub></p>
+
+GhostCast is an MCP server that films short vertical videos. A 3D host reads your article, or takes your facts, and tells
+the story in their own words: voice, camera, captions and full-screen cards included. It takes about two minutes.
+
+Nothing to install and no key: you add an address and sign in. Free, 10 clips a month.
+
+## Connect
+
+**Claude Code**
+
+```
+claude mcp add --transport http -s user ghostcast https://ghostcast.live/mcp
+claude mcp login ghostcast
+```
+
+or as a plugin, from inside Claude Code, then sign in from `/mcp`:
+
+```
+/plugin marketplace add vladvlasov256/ghostcast-mcp
+/plugin install ghostcast@ghostcast
+```
+
+**Codex**
+
+```
+codex mcp add ghostcast --url https://ghostcast.live/mcp
+codex mcp login ghostcast
+```
+
+**Claude on the web and desktop**: Settings → Connectors → add a custom connector with the address
+`https://ghostcast.live/mcp`.
+
+Your browser opens, you sign in to GhostCast and allow the program to make clips for you. It gets nothing else: not your
+email, not the rest of your account.
+
+To check that it works, ask: *how many GhostCast clips do I have left?* It costs nothing.
+
+## What to ask for
+
+### A link
+
+An article, or a post on X or Threads.
+
+> Make a GhostCast clip from https://en.wikipedia.org/wiki/Boaty_McBoatface
+
+[▶ Watch: The Internet Lost Its Ship Name](VIDEO_LINK)
+
+<details><summary>What Riya said</summary>
+
+So Britain let the internet name its two-hundred-million-pound polar research ship, and the internet said Boaty McBoatface, three times the votes of the runner-up, and the government went with Sir David Attenborough, who'd come fifth. The name got a little submarine instead, an "eloquent compromise", somebody called it. And the sub went to Antarctica and found a way the deep ocean mixes that wasn't in anyone's climate models. Impressive, if I were the sort.
+
+</details>
+
+### Your own story
+
+Facts in any order, and how you want it told.
+
+> Make a GhostCast clip, let Dean tell it as if it happened to him. I bought a smart lock, $280. At 11 pm it started an
+> update while I was taking out the trash, and locked behind me. The app said "Your home is secure." 50 minutes in the
+> hallway in slippers. Then a neighbour opened it with a butter knife in 40 seconds. Keep it dry, end on the knife.
+
+[▶ Watch: The Smart Lock Update](VIDEO_NOTES)
+
+<details><summary>What Dean said</summary>
+
+I bought a smart lock for my front door, 280 dollars, and at eleven at night it started installing an update while I was out taking the trash. The door shut behind me and locked, and the app said my home was secure, which was true, from me especially. I stood in the hallway in slippers for fifty minutes while it finished. The neighbour came and opened it with a butter knife in forty seconds.
+
+</details>
+
+### Just an idea
+
+No link and no facts: Claude gathers them and passes them on, because the host looks nothing up.
+
+> Make a GhostCast clip about why an octopus has three hearts. Like gossip.
+
+[▶ Watch: Octopus with three hearts](VIDEO_IDEA)
+
+<details><summary>What Claude passed to the host</summary>
+
+```
+Why an octopus has three hearts, and why it would rather crawl than swim.
+
+Facts:
+- An octopus has three hearts. Two of them push blood through the gills, one for each gill. The third sends it to the rest of the body.
+- When an octopus swims, the third heart stops beating. Swimming tires it out, so most of the time it crawls.
+- Its blood is blue: it carries oxygen with copper, where ours uses iron.
+- It has eight arms, and about two thirds of its nerve cells are in the arms and not in the head.
+
+How to tell it: as gossip about somebody with three hearts who still will not do cardio. End on that.
+```
+
+</details>
+
+<details><summary>What Riya said</summary>
+
+There's an octopus, a creature with three hearts, two of them just for the gills, one each, very conscientious, and the third for everything else. And that third one simply stops when it swims. Swimming wears it out, apparently, so it crawls, mostly, on eight arms, which is a lot of limbs to drag along the seafloor when you've got three hearts and still won't do cardio.
+
+</details>
+
+### More to try
+
+> Turn today's three biggest AI stories into three clips.
+
+> Same story, but let Dean tell it, and make him sarcastic.
+
+> Сделай ролик по этой статье на русском.
+
+> Make me a host: Dean, enthusiastic, no sarcasm. Keep him for my channel.
+
+## The hosts
+
+| | |
+|---|---|
+| **Riya** | Ironic, biting, quick. Not easily impressed, and lets you know. |
+| **Dean** | Calm and open. Explains it to you like a friend would. |
+
+Change the voice, the style, how much sarcasm, how fast they talk and how much the face shows. Both speak English and Russian.
+
+## Tools
+
+| Tool | What it does |
+|---|---|
+| `make_clip` | Starts a clip from a link or a prompt, in English or Russian |
+| `get_clip` | Waits for it: its page, the mp4 and every word the host said |
+| `list_clips` | Your last 100 clips |
+| `get_options` | Characters, voices, styles, and how many clips you have left |
+| `list_hosts`, `save_host`, `delete_host` | Hosts of your own |
+
+The server also hands out a skill, `make-clip`: how to get a good clip out of these tools. Claude Code picks it up by itself.
+
+## Good to know
+
+- 10 clips a month and one at a time, together with the ones you make on [ghostcast.live](https://ghostcast.live).
+- Anybody with a clip's link can open it. It is kept for 30 days, so download the ones you like.
+- The host won't tell stories about deaths, illness, war or crime with victims, and gives no medical, legal or financial advice.
+- The host tells it in their own words and can get something wrong. Read `said` before you post it.
+- Audio as a source isn't supported yet: links and text only.
+
+Something is broken, or you made something great? [Open an issue](../../issues).
+
+[ghostcast.live](https://ghostcast.live) · [Privacy](https://ghostcast.live/privacy)

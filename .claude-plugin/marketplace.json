@@ -1,0 +1,13 @@
+{
+  "name": "ghostcast",
+  "owner": { "name": "GhostCast", "url": "https://ghostcast.live" },
+  "metadata": { "description": "Short videos told by a 3D host, made from Claude Code" },
+  "plugins": [
+    {
+      "name": "ghostcast",
+      "source": "./plugin",
+      "description": "Turn a link or an idea into a 20-30 second vertical video told by a 3D host",
+      "homepage": "https://ghostcast.live"
+    }
+  ]
+}

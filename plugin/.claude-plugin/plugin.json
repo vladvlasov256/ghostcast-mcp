@@ -1,0 +1,11 @@
+{
+  "name": "ghostcast",
+  "version": "1.0.0",
+  "description": "Turn a link or an idea into a 20-30 second vertical video told by a 3D host",
+  "author": {
+    "name": "GhostCast",
+    "url": "https://ghostcast.live"
+  },
+  "homepage": "https://ghostcast.live",
+  "privacyPolicyUrl": "https://ghostcast.live/privacy"
+}
