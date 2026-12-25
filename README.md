@@ -3,9 +3,9 @@
 <p align="center"><b>Give Claude a link or an idea. Get a 30-second video with a host who has opinions.</b></p>
 
 <table align="center"><tr>
-<td align="center"><a href="https://github.com/user-attachments/assets/7cdffac5-b07a-4e30-9ab6-e8be2a64f06e"><img src="examples/link.webp" width="260" alt="Riya, a 3D host in a night-time studio, tells how the internet named a ship"></a><br><b>From a link</b></td>
-<td align="center"><a href="https://github.com/user-attachments/assets/508aa525-a5cc-48a5-8bf1-0939c3f6a5da"><img src="examples/notes.webp" width="260" alt="Dean, a 3D host, tells how a smart lock locked him out"></a><br><b>From your own story</b></td>
-<td align="center"><a href="https://github.com/user-attachments/assets/8461575e-0014-433f-847f-d057e934183c"><img src="examples/idea.webp" width="260" alt="Riya tells about an octopus with three hearts"></a><br><b>From just an idea</b></td>
+<td align="center"><a href="https://github.com/user-attachments/assets/42fa4add-66a8-4827-be53-9729bb5ce904"><img src="examples/link.webp" width="260" alt="Riya, a 3D host in a night-time studio, tells how the internet named a ship"></a><br><b>From a link</b></td>
+<td align="center"><a href="https://github.com/user-attachments/assets/0e22b0e2-7d64-499c-8631-f9cc5eff0b79"><img src="examples/notes.webp" width="260" alt="Dean, a 3D host, tells how a smart lock locked him out"></a><br><b>From your own story</b></td>
+<td align="center"><a href="https://github.com/user-attachments/assets/dfe7efc8-2964-441c-8cdc-642ca89da171"><img src="examples/idea.webp" width="260" alt="Riya tells about an octopus with three hearts"></a><br><b>From just an idea</b></td>
 </tr></table>
 
 <p align="center"><sub>Click a clip to watch it with sound. How each one was made is <a href="#what-to-ask-for">below</a>.</sub></p>
@@ -54,7 +54,7 @@ An article, or a post on X or Threads.
 
 > Make a GhostCast clip from https://en.wikipedia.org/wiki/Boaty_McBoatface
 
-[▶ Watch: The Internet Lost Its Ship Name](https://github.com/user-attachments/assets/7cdffac5-b07a-4e30-9ab6-e8be2a64f06e)
+[▶ Watch: The Internet Lost Its Ship Name](https://github.com/user-attachments/assets/42fa4add-66a8-4827-be53-9729bb5ce904)
 
 <details><summary>What Riya said</summary>
 
@@ -70,7 +70,7 @@ Facts in any order, and how you want it told. Claude puts them in order for the 
 > update while I was taking out the trash, and locked behind me. The app said "Your home is secure." 50 minutes in the
 > hallway in slippers. Then a neighbour opened it with a butter knife in 40 seconds. Keep it dry, end on the knife.
 
-[▶ Watch: The Smart Lock Update](https://github.com/user-attachments/assets/508aa525-a5cc-48a5-8bf1-0939c3f6a5da)
+[▶ Watch: The Smart Lock Update](https://github.com/user-attachments/assets/0e22b0e2-7d64-499c-8631-f9cc5eff0b79)
 
 <details><summary>What Claude passed to the host</summary>
 
@@ -101,7 +101,7 @@ No link and no facts: Claude gathers them and passes them on, because the host l
 
 > Make a GhostCast clip about why an octopus has three hearts. Like gossip.
 
-[▶ Watch: Octopus with three hearts](https://github.com/user-attachments/assets/8461575e-0014-433f-847f-d057e934183c)
+[▶ Watch: Octopus with three hearts](https://github.com/user-attachments/assets/dfe7efc8-2964-441c-8cdc-642ca89da171)
 
 <details><summary>What Claude passed to the host</summary>
 
