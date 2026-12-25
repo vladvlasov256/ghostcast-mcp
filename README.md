@@ -137,10 +137,8 @@ There's an octopus, a creature with three hearts, two of them just for the gills
 
 ## The hosts
 
-| | |
-|---|---|
-| **Riya** | Ironic, biting, quick. Not easily impressed, and lets you know. |
-| **Dean** | Calm and open. Explains it to you like a friend would. |
+- **Riya** is ironic, biting and quick. Not easily impressed, and lets you know.
+- **Dean** is calm and open. Explains it to you like a friend would.
 
 Change the voice, the style, how much sarcasm, how fast they talk and how much the face shows. Both speak English and Russian.
 
@@ -154,7 +152,7 @@ Change the voice, the style, how much sarcasm, how fast they talk and how much t
 | `get_options` | Characters, voices, styles, and how many clips you have left |
 | `list_hosts`, `save_host`, `delete_host` | Hosts of your own |
 
-The server also hands out a skill, `make-clip`: how to get a good clip out of these tools. Claude Code picks it up by itself.
+The server also hands out a skill, `make-clip`: how to get a good clip out of these tools. Programs that support skills over MCP pick it up by themselves.
 
 ## Good to know
 
