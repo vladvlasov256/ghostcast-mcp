@@ -125,6 +125,17 @@ There's an octopus, a creature with three hearts, two of them just for the gills
 
 </details>
 
+### A recording
+
+3 to 60 seconds of somebody speaking, performed word for word. Their voice becomes the host's, or stays as it is.
+
+> Make a GhostCast clip from ~/Desktop/voice-memo.m4a, in Riya's voice.
+
+> Here is a voice-over I made, intro.mp3. Let Dean perform it, keep the voice.
+
+This one needs a program that can run commands on the machine where the file is, such as Claude Code or Codex: it converts
+the file with `ffmpeg` and sends it. The recording is deleted once the clip is made, a day later at most.
+
 ### More to try
 
 > Turn today's three biggest AI stories into three clips.
@@ -146,7 +157,8 @@ Change the voice, the style, how much sarcasm, how fast they talk and how much t
 
 | Tool | What it does |
 |---|---|
-| `make_clip` | Starts a clip from a link or a prompt, in English or Russian |
+| `make_clip` | Starts a clip from a link, a prompt or a recording, in English or Russian |
+| `start_upload` | Gives a one-time address for a recording, and the commands that send it |
 | `get_clip` | Waits for it: its page, the mp4 and every word the host said |
 | `list_clips` | Your last 100 clips |
 | `get_options` | Characters, voices, styles, and how many clips you have left |
@@ -160,7 +172,7 @@ The server also hands out a skill, `make-clip`: how to get a good clip out of th
 - Anybody with a clip's link can open it. It is kept for 30 days, so download the ones you like.
 - The host won't tell stories about deaths, illness, war or crime with victims, and gives no medical, legal or financial advice.
 - The host tells it in their own words and can get something wrong. Read `said` before you post it.
-- Audio as a source isn't supported yet: links and text only.
+- A recording is performed as it is: pauses, "um" and all. Send only your own voice, or one you may use.
 
 Something is broken, or you made something great? [Open an issue](../../issues).
 
