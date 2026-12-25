@@ -3,12 +3,12 @@
 <p align="center"><b>Give Claude a link or an idea. Get a 30-second video with a host who has opinions.</b></p>
 
 <table align="center"><tr>
-<td align="center"><a href="VIDEO_LINK"><img src="examples/link.webp" width="260" alt="Riya, a 3D host in a night-time studio, tells how the internet named a ship"></a><br><b>From a link</b></td>
-<td align="center"><a href="VIDEO_NOTES"><img src="examples/notes.webp" width="260" alt="Dean, a 3D host, tells how a smart lock locked him out"></a><br><b>From your own story</b></td>
-<td align="center"><a href="VIDEO_IDEA"><img src="examples/idea.webp" width="260" alt="Riya tells about an octopus with three hearts"></a><br><b>From just an idea</b></td>
+<td align="center"><a href="https://github.com/user-attachments/assets/7cdffac5-b07a-4e30-9ab6-e8be2a64f06e"><img src="examples/link.webp" width="260" alt="Riya, a 3D host in a night-time studio, tells how the internet named a ship"></a><br><b>From a link</b></td>
+<td align="center"><a href="https://github.com/user-attachments/assets/508aa525-a5cc-48a5-8bf1-0939c3f6a5da"><img src="examples/notes.webp" width="260" alt="Dean, a 3D host, tells how a smart lock locked him out"></a><br><b>From your own story</b></td>
+<td align="center"><a href="https://github.com/user-attachments/assets/8461575e-0014-433f-847f-d057e934183c"><img src="examples/idea.webp" width="260" alt="Riya tells about an octopus with three hearts"></a><br><b>From just an idea</b></td>
 </tr></table>
 
-<p align="center"><sub>Click a clip to watch it with sound. What was asked for each one is <a href="#what-to-ask-for">below</a>.</sub></p>
+<p align="center"><sub>Click a clip to watch it with sound. How each one was made is <a href="#what-to-ask-for">below</a>.</sub></p>
 
 GhostCast is an MCP server that films short vertical videos. A 3D host reads your article, or takes your facts, and tells
 the story in their own words: voice, camera, captions and full-screen cards included. It takes about two minutes.
@@ -54,7 +54,7 @@ An article, or a post on X or Threads.
 
 > Make a GhostCast clip from https://en.wikipedia.org/wiki/Boaty_McBoatface
 
-[▶ Watch: The Internet Lost Its Ship Name](VIDEO_LINK)
+[▶ Watch: The Internet Lost Its Ship Name](https://github.com/user-attachments/assets/7cdffac5-b07a-4e30-9ab6-e8be2a64f06e)
 
 <details><summary>What Riya said</summary>
 
@@ -64,13 +64,30 @@ So Britain let the internet name its two-hundred-million-pound polar research sh
 
 ### Your own story
 
-Facts in any order, and how you want it told.
+Facts in any order, and how you want it told. Claude puts them in order for the host.
 
 > Make a GhostCast clip, let Dean tell it as if it happened to him. I bought a smart lock, $280. At 11 pm it started an
 > update while I was taking out the trash, and locked behind me. The app said "Your home is secure." 50 minutes in the
 > hallway in slippers. Then a neighbour opened it with a butter knife in 40 seconds. Keep it dry, end on the knife.
 
-[▶ Watch: The Smart Lock Update](VIDEO_NOTES)
+[▶ Watch: The Smart Lock Update](https://github.com/user-attachments/assets/508aa525-a5cc-48a5-8bf1-0939c3f6a5da)
+
+<details><summary>What Claude passed to the host</summary>
+
+```
+A story that happened to the person who asks for the clip. Tell it from the first person.
+
+Facts:
+- They bought a smart lock for their front door. It cost 280 dollars.
+- At 11 at night the lock started installing an update, while they were taking out the trash. The door locked behind them.
+- The app said: "Your home is secure."
+- They stood in the hallway in slippers. The update took 50 minutes.
+- The neighbour came out and opened the door with a butter knife in 40 seconds.
+
+How to tell it: dry, as if it is all perfectly normal. End on the butter knife.
+```
+
+</details>
 
 <details><summary>What Dean said</summary>
 
@@ -84,7 +101,7 @@ No link and no facts: Claude gathers them and passes them on, because the host l
 
 > Make a GhostCast clip about why an octopus has three hearts. Like gossip.
 
-[▶ Watch: Octopus with three hearts](VIDEO_IDEA)
+[▶ Watch: Octopus with three hearts](https://github.com/user-attachments/assets/8461575e-0014-433f-847f-d057e934183c)
 
 <details><summary>What Claude passed to the host</summary>
 
