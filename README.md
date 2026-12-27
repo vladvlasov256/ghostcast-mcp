@@ -11,7 +11,8 @@
 <p align="center"><sub>Click a clip to watch it with sound and see what was asked for.</sub></p>
 
 GhostCast is an MCP server that films short vertical videos. A 3D host reads your article, or takes your facts, and tells
-the story in their own words: voice, camera, captions and full-screen cards included. It takes about two minutes.
+the story in their own words: voice, camera, captions and the story's own pictures and videos included. It takes three or four
+minutes.
 
 Nothing to install and no key: you add an address and sign in. Free, 10 clips a month.
 
@@ -50,7 +51,7 @@ To check that it works, ask: *how many GhostCast clips do I have left?* It costs
 
 ### A link
 
-An article, or a post on X or Threads.
+An article, or a post on X or Threads. The clip shows the pictures and videos found there, each with its site's name on it.
 
 > Make a GhostCast clip from https://en.wikipedia.org/wiki/Boaty_McBoatface
 
