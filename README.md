@@ -55,6 +55,9 @@ An article, or a post on X or Threads. The clip shows the pictures and videos fo
 
 > Make a GhostCast clip from https://en.wikipedia.org/wiki/Boaty_McBoatface
 
+In about a minute Claude shows you two or three jokes the clip can be built on. Take one, or say *you choose*. To skip it,
+say so when you ask: *pick the joke yourself*.
+
 [▶ Watch: The Internet Lost Its Ship Name](https://github.com/user-attachments/assets/42fa4add-66a8-4827-be53-9729bb5ce904)
 
 <details><summary>What Riya said</summary>
@@ -172,6 +175,7 @@ Change the voice, the style, how much sarcasm, how fast they talk and how much t
 | Tool | What it does |
 |---|---|
 | `make_clip` | Starts a clip from a link, a prompt, a recording or a video of yourself, in English or Russian |
+| `choose_joke` | Takes the joke you chose of the two or three offered for a link; the clip goes on |
 | `start_upload` | Gives a one-time address for a recording or a video's voice and face, and the commands that send it |
 | `get_clip` | Waits for it: its page, the mp4 and every word the host said |
 | `list_clips` | Your last 100 clips |
