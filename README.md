@@ -142,6 +142,11 @@ This is an octopus at the aquarium. A gloved hand has come to say hello. It has 
 
 > Here is a voice-over I made, intro.mp3. Let Dean perform it, keep the voice.
 
+> Only the video, no edit: Riya says intro.mp3 in one close shot, on a transparent background.
+
+We do the whole edit or none of it. Without it you get the host in one shot, close, medium or wide, exactly as long as your
+recording, to edit yourself.
+
 This one needs a program that can run commands on the machine where the file is, such as Claude Code or Codex: it converts
 the file with `ffmpeg` and sends it. The recording is deleted once the clip is made, a day later at most.
 
