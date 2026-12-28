@@ -142,9 +142,6 @@ This is an octopus at the aquarium. A gloved hand has come to say hello. It has 
 
 > Here is a voice-over I made, intro.mp3. Let Dean perform it, keep the voice.
 
-This one needs a program that can run commands on the machine where the file is, such as Claude Code or Codex: it converts
-the file with `ffmpeg` and sends it. The recording is deleted once the clip is made, a day later at most.
-
 ### A video of yourself
 
 3 to 60 seconds of you talking to a camera. The host takes your place: your face, your looks, your timing. Pauses, "um",
@@ -164,6 +161,8 @@ face models (10 MB) the first time. Like a recording, it takes a program that ca
 
 > Same story, but let Dean tell it, and make him sarcastic.
 
+> Make a short one from this link, 20 seconds or so.
+
 > Сделай ролик по этой статье на русском.
 
 > Make me a host: Dean, enthusiastic, no sarcasm. Keep him for my channel.
@@ -179,11 +178,11 @@ Change the voice, the style, how much sarcasm, how fast they talk and how much t
 
 | Tool | What it does |
 |---|---|
-| `make_clip` | Starts a clip from a link, a prompt, a recording or a video of yourself, in English or Russian |
+| `make_clip` | Starts a clip from a link, a prompt, a recording or a video of yourself, in English or Russian, the usual length or short, and says how many you have left |
 | `choose_joke` | Takes the joke you chose of the two or three offered for a link; the clip goes on |
 | `review_text` | Films the words you have read, has them changed as you ask, or drops the clip |
 | `start_upload` | Gives a one-time address for a recording or a video's voice and face, and the commands that send it |
-| `get_clip` | Waits for it: its page, the mp4 and every word the host said |
+| `get_clip` | Waits for it: its page, the mp4, how many seconds it is and every word the host said |
 | `list_clips` | Your last 100 clips |
 | `get_options` | Characters, voices, styles, and how many clips you have left |
 | `list_hosts`, `save_host`, `delete_host` | Hosts of your own |
@@ -193,6 +192,8 @@ The server also hands out a skill, `make-clip`: how to get a good clip out of th
 ## Good to know
 
 - 10 clips a month and one at a time, together with the ones you make on [ghostcast.live](https://ghostcast.live).
+- A clip is 25 to 40 seconds, a short one 15 to 27. There is no asking for exact seconds. A recording stays as long as it is.
+- What you ask for in words beats the host's habits: ask Riya to be kind, and she is. Facts stay facts.
 - Anybody with a clip's link can open it. It is kept for 30 days, so download the ones you like.
 - The host won't tell stories about deaths, illness, war or crime with victims, and gives no medical, legal or financial advice.
 - The host tells it in their own words and can get something wrong. Read `said` before you post it.
