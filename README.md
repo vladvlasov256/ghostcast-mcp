@@ -142,6 +142,9 @@ This is an octopus at the aquarium. A gloved hand has come to say hello. It has 
 
 > Here is a voice-over I made, intro.mp3. Let Dean perform it, keep the voice.
 
+This one needs a program that can run commands on the machine where the file is, such as Claude Code or Codex: it converts
+the file with `ffmpeg` and sends it. The recording is deleted once the clip is made, a day later at most.
+
 ### A video of yourself
 
 3 to 60 seconds of you talking to a camera. The host takes your place: your face, your looks, your timing. Pauses, "um",
