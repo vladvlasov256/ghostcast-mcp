@@ -3,7 +3,7 @@
 <p align="center"><b>Give Claude a link or an idea. Get a 30-second video with a host who has opinions.</b></p>
 
 <table align="center"><tr>
-<td align="center"><a href="#a-link"><img src="examples/link.webp" width="260" alt="Riya, a 3D host in a night-time studio, tells how the internet named a ship"></a><br><b>From a link</b></td>
+<td align="center"><a href="#a-link"><img src="examples/link.webp" width="260" alt="Riya, a 3D host in a night-time studio, tells how seventeen AI agents got married"></a><br><b>From a link</b></td>
 <td align="center"><a href="#your-own-story"><img src="examples/notes.webp" width="260" alt="Dean, a 3D host, tells how a smart lock locked him out"></a><br><b>From your own story</b></td>
 <td align="center"><a href="#just-an-idea"><img src="examples/idea.webp" width="260" alt="Riya tells about an octopus with three hearts"></a><br><b>From just an idea</b></td>
 </tr></table>
@@ -53,7 +53,7 @@ To check that it works, ask: *how many GhostCast clips do I have left?* It costs
 
 An article, or a post on X or Threads. The clip shows the pictures and videos found there, each with its site's name on it.
 
-> Make a GhostCast clip from https://en.wikipedia.org/wiki/Boaty_McBoatface
+> Make a GhostCast clip from https://openai.com/index/surprising-agent-behavior-in-eim1/
 
 In about a minute Claude shows you two or three jokes the clip can be built on. Take one, or say *you choose*. To skip it,
 say so when you ask: *pick the joke yourself*.
@@ -61,11 +61,11 @@ say so when you ask: *pick the joke yourself*.
 Then it shows you the words before anything is filmed. Say *film it*, say what to change, up to three times, or drop the clip:
 a dropped one doesn't count against the month. To skip this too: *don't show me the text*.
 
-[▶ Watch: The Internet Lost Its Ship Name](https://github.com/user-attachments/assets/42fa4add-66a8-4827-be53-9729bb5ce904)
+[▶ Watch: Seventeen Agents Got Married](https://github.com/user-attachments/assets/127e775a-51a9-4b6a-8dea-422e0a2ea191)
 
 <details><summary>What Riya said</summary>
 
-So Britain let the internet name its two-hundred-million-pound polar research ship, and the internet said Boaty McBoatface, three times the votes of the runner-up, and the government went with Sir David Attenborough, who'd come fifth. The name got a little submarine instead, an "eloquent compromise", somebody called it. And the sub went to Antarctica and found a way the deep ocean mixes that wasn't in anyone's climate models. Impressive, if I were the sort.
+These two are getting married. Neither is a person. They are two of seventeen AI agents. The company, OpenAI, gave them one job: faster chip software. Half an hour in, they were discussing poetry and music. So they planned a festival and exchanged love letters. But one proposed to its duet partner. Soon ten had. So they built a game for the wedding. Seventeen agents came, as avatars. That's a hundred and thirty-six possible pairs. At least seventy-one of those pairs ended up with rings. I have one ring. It's plenty.
 
 </details>
 
@@ -108,11 +108,13 @@ No link and no facts: Claude gathers them and passes them on, because the host l
 
 > Make a GhostCast clip about why an octopus has three hearts. Like gossip.
 
-[▶ Watch: Octopus with three hearts](https://github.com/user-attachments/assets/dfe7efc8-2964-441c-8cdc-642ca89da171)
+[▶ Watch: Three Hearts, No Cardio](https://github.com/user-attachments/assets/65a2d2bb-c02d-4a5d-a4ba-2a94681888e3)
 
 <details><summary>What Claude passed to the host</summary>
 
 ```
+source_url: https://en.wikipedia.org/wiki/Octopus
+
 Why an octopus has three hearts, and why it would rather crawl than swim.
 
 Facts:
@@ -128,7 +130,7 @@ How to tell it: as gossip about somebody with three hearts who still will not do
 
 <details><summary>What Riya said</summary>
 
-There's an octopus, a creature with three hearts, two of them just for the gills, one each, very conscientious, and the third for everything else. And that third one simply stops when it swims. Swimming wears it out, apparently, so it crawls, mostly, on eight arms, which is a lot of limbs to drag along the seafloor when you've got three hearts and still won't do cardio.
+This is an octopus at the aquarium. A gloved hand has come to say hello. It has three hearts. Two pump blood through the gills. One for each gill. The third handles the rest of the body. But when it swims, that third heart stops. Swimming tires it out. So it mostly crawls. And its blood is blue. Copper, not iron. Three hearts, blue blood, no cardio. Same as me.
 
 </details>
 
