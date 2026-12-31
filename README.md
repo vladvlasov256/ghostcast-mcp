@@ -163,6 +163,20 @@ The video stays on your machine. A small program, [track.py](https://ghostcast.l
 your voice and 58 numbers about your face, 30 times a second, are sent. It needs `uv` and `ffmpeg`, and downloads Google's
 face models (10 MB) the first time. Like a recording, it takes a program that can run commands on that machine.
 
+### A podcast of two
+
+You and a friend talk over any call you like, in different countries if you like, and each of you records yourself on
+video, up to 30 minutes. You get the same talk in our studio: two characters with your faces, your timing and your words, in
+the characters' voices. The camera follows whoever talks, and long silences are made shorter.
+
+> Make a GhostCast podcast from me.mp4 and friend.mp4: I am Dean, my friend is Riya.
+
+Before you record: headphones on both, start both recordings, then clap together once. The podcast begins right after the
+clap. Recorded already, without a clap? Give Claude the second in each file where it should begin.
+
+Like a video of yourself, both videos stay on your machines: Claude gives you the commands for your friend to run on theirs,
+good for twelve hours. What they send is deleted once the podcast is made, a day later at most.
+
 ### More to try
 
 > Turn today's three biggest AI stories into three clips.
@@ -189,17 +203,21 @@ Change the voice, the style, how much sarcasm, how fast they talk and how much t
 | `make_clip` | Starts a clip from a link, a prompt, a recording or a video of yourself, in English or Russian, the usual length or short, and says how many you have left |
 | `choose_joke` | Takes the joke you chose of the two or three offered for a link; the clip goes on |
 | `review_text` | Films the words you have read, has them changed as you ask, or drops the clip |
-| `start_upload` | Gives a one-time address for a recording or a video's voice and face, and the commands that send it |
+| `start_upload` | Gives a one-time address for a recording or a video's voice and face, for a clip or a podcast, and the commands that send it |
+| `make_podcast` | Starts a podcast from two people's recordings, each sent with `start_upload`, and says how many minutes you have left |
+| `get_podcast` | Waits for it: how much of it is made, then the mp4 |
+| `list_podcasts` | Your last 100 podcasts |
 | `get_clip` | Waits for it: its page, the mp4, how many seconds it is and every word the host said |
 | `list_clips` | Your last 100 clips |
-| `get_options` | Characters, voices, styles, and how many clips you have left |
+| `get_options` | Characters, voices, styles, and how many clips and podcast minutes you have left |
 | `list_hosts`, `save_host`, `delete_host` | Hosts of your own |
 
-The server also hands out a skill, `make-clip`: how to get a good clip out of these tools. Programs that support skills over MCP pick it up by themselves.
+The server also hands out two skills, `make-clip` and `make-podcast`: how to get a good one out of these tools. Programs that support skills over MCP pick it up by themselves.
 
 ## Good to know
 
 - 10 clips a month and one at a time, together with the ones you make on [ghostcast.live](https://ghostcast.live).
+- 30 podcast minutes a month, together with the podcast rooms on the site. A podcast opens for whoever has the link to its file, for 30 days.
 - A clip is 25 to 40 seconds, a short one 15 to 27. There is no asking for exact seconds. A recording stays as long as it is.
 - What you ask for in words beats the host's habits: ask Riya to be kind, and she is. Facts stay facts.
 - Anybody with a clip's link can open it. It is kept for 30 days, so download the ones you like.
