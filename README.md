@@ -177,6 +177,13 @@ clap. Recorded already, without a clap? Give Claude the second in each file wher
 Like a video of yourself, both videos stay on your machines: Claude gives you the commands for your friend to run on theirs,
 good for twelve hours. What they send is deleted once the podcast is made, a day later at most.
 
+One finished video with both of you works too, such as an interview that is already cut, up to 30 minutes:
+
+> Make a GhostCast podcast from interview.mp4: the host is Riya, the guest is Dean.
+
+A small program on your machine finds the two faces, works out whose voice is whose, and saves a picture of each, so that
+Claude can ask who becomes whom.
+
 ### More to try
 
 > Turn today's three biggest AI stories into three clips.
@@ -204,7 +211,7 @@ Change the voice, the style, how much sarcasm, how fast they talk and how much t
 | `choose_joke` | Takes the joke you chose of the two or three offered for a link; the clip goes on |
 | `review_text` | Films the words you have read, has them changed as you ask, or drops the clip |
 | `start_upload` | Gives a one-time address for a recording or a video's voice and face, for a clip or a podcast, and the commands that send it |
-| `make_podcast` | Starts a podcast from two people's recordings, each sent with `start_upload`, and says how many minutes you have left |
+| `make_podcast` | Starts a podcast from two people's recordings, or one finished video with both, sent with `start_upload`, and says how many minutes you have left |
 | `get_podcast` | Waits for it: how much of it is made, then the mp4 |
 | `list_podcasts` | Your last 100 podcasts |
 | `get_clip` | Waits for it: its page, the mp4, how many seconds it is and every word the host said |
